@@ -14,7 +14,7 @@
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
   - [ ] searching and filtering
     - [ ] search grammar of `elfeed`
-    - [ ] enhanced `\` to search all feed content like `newsboat`
+    - [ ] enhanced `/` to search all feed content like `newsboat`
   - [ ] basic integrations
     - [x] telescope.nvim
     - [ ] zenmode.nvim
