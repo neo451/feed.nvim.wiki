@@ -1,4 +1,4 @@
-# 1.0 stable core of a simple, local reader
+# 1.0 a stable, simple and local reader
   - [x] handle mainstream feed versions 
     - [x] rss
     - [x] json
