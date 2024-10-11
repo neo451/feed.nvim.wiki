@@ -17,8 +17,9 @@
     - [ ] enhanced `/` to search all feed content like `newsboat`
   - [ ] basic integrations
     - [x] telescope.nvim
+    - [x] urlview.nvim # ended up as a custom implementaion
+    - [ ] render-markdown.nvim 
     - [ ] zenmode.nvim
-    - [ ] urlview.nvim
     - [ ] w3m.vim
   - [ ] Rsshub integration
   - [ ] A short and concise getting-started guide
