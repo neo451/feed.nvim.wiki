@@ -24,7 +24,7 @@
   - [ ] A short and concise getting-started guide
 
 # 2.0 a full-featured web feed reader
-- [ ] handle old and esoteric feeds
+- [ ] handle old and esoteric feed formats
    - [ ] all feed types supported by [feedparser](https://github.com/kurtmckee/feedparser/blob/b3f6498bb50c59ccbc3d4ab0e4fac5687da2dea0/feedparser/api.py#L53)
 - [ ] act as feed service client
    - [ ] Tiny Tiny Rss
@@ -35,6 +35,8 @@
 - [ ] support expressive callbacks and hooks for user hacking
 - [ ] deep integrations and extensions
    - [ ] like [elfeed-org](https://github.com/remyhonig/elfeed-org), allow feed management by markup files
+- [ ] web interface like `elfeed-web`
+   - [ ] [lapis](https://leafo.net/lapis/reference.html)?
 
 
 
