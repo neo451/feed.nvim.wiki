@@ -10,7 +10,7 @@
 
 # [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)
 - Allows rendering markdown entries beautifully.
-- [ ] "TODO" link concealing need fixing to look like legit feed reader.
+- [ ] *TODO* link concealing need fixing to look like legit feed reader.
 
 # [w3m.vim](https://github.com/yuratomo/w3m.vim)
 - Allows more browser-like reading.
