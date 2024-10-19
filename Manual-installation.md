@@ -1,4 +1,4 @@
-Using [lazy.nvim] or other managers without `luarocks` support.
+Using older versions of [lazy.nvim] or other managers without `luarocks` support.
 First, you need to declare these dependencies:
 ```lua
 return {
