@@ -2,16 +2,16 @@
   - [x] handle mainstream feed versions 
     - [x] rss
     - [x] json
-    - [ ] [WIP] atom
+    - [x] atom
   - [x] main UI
      - [x] FeedIndex
      - [x] FeedEntry
   - [ ] opml support
     - [x] import/export simple opml files
-    - [ ] support nested opml files
-    - [ ] test import of big opml entries, enable to fetch all and format them correctly
+    - [x] test import of big opml entries, enable to fetch all and format them correctly
        - https://github.com/paulirish/frontend-feeds
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
+    - [ ] support nested opml files
   - [ ] searching and filtering
     - [ ] search grammar of `elfeed`
     - [ ] enhanced `/` to search all feed content like `newsboat`
@@ -21,6 +21,7 @@
     - [ ] render-markdown.nvim 
     - [ ] zenmode.nvim
     - [ ] w3m.vim
+    - [ ] ChatGPT.nvim / openai-lua lib
   - [ ] Rsshub integration
   - [ ] A short and concise getting-started guide
 
