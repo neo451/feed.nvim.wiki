@@ -3,27 +3,27 @@
     - [x] rss
     - [x] json
     - [x] atom
-  - [x] main UI
-     - [x] FeedIndex
-     - [x] FeedEntry
   - [ ] opml support
     - [x] import/export simple opml files
     - [x] test import of big opml entries, enable to fetch all and format them correctly
        - https://github.com/paulirish/frontend-feeds
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
     - [ ] support nested opml files
+  - [ ] main UI
+     - [x] FeedIndex
+     - [x] FeedEntry
+     - [x] Notification UI
+     - [ ] WinBar
+  - [x] telescope like extensible API
   - [ ] searching and filtering
     - [ ] search grammar of `elfeed`
-    - [ ] enhanced `/` to search all feed content like `newsboat`
+    - [ ] `rg` based live_grep
+      - [x] Telescope
+      - [ ] native
   - [ ] basic integrations
     - [x] telescope.nvim
     - [x] urlview.nvim # ended up as a custom implementaion
-    - [ ] render-markdown.nvim 
-    - [ ] zenmode.nvim
-    - [ ] w3m.vim
-    - [ ] ChatGPT.nvim / openai-lua lib
-  - [ ] Rsshub integration
-  - [ ] A short and concise getting-started guide
+  - [ ] A Getting-started guide
 
 # 2.0 a full-featured web feed reader
 - [ ] handle old and esoteric feed formats
@@ -36,7 +36,12 @@
 - [ ] read `newsboat` configs and feeds for better migration
 - [ ] support expressive callbacks and hooks for user hacking
 - [ ] deep integrations and extensions
+   - [ ] Rsshub integration
    - [ ] like [elfeed-org](https://github.com/remyhonig/elfeed-org), allow feed management by markup files
+   - [ ] zenmode.nvim
+   - [ ] w3m.vim
+   - [ ] ChatGPT.nvim / openai-lua lib
+   - [ ] render-markdown.nvim 
 - [ ] web interface like `elfeed-web`
    - [ ] [lapis](https://leafo.net/lapis/reference.html)?
 
