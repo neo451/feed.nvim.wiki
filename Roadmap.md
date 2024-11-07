@@ -33,6 +33,7 @@
    - [ ] Inoreader/Old reader/Feedly...
 - [ ] more customizable UI
    - [ ] folders of feed views like `newsboat`
+   - [ ] expose API to show entries in dashboard plugins
 - [ ] read `newsboat` configs and feeds for better migration
 - [ ] support expressive callbacks and hooks for user hacking
 - [ ] deep integrations and extensions
