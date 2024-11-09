@@ -3,6 +3,7 @@
     - [x] rss
     - [x] json
     - [x] atom
+  - [ ] stable feed fetching *WIP*
   - [ ] opml support
     - [x] import/export simple opml files
     - [x] test import of big opml entries, enable to fetch all and format them correctly
@@ -12,28 +13,39 @@
   - [ ] main UI
      - [x] FeedIndex
      - [x] FeedEntry
-     - [x] Notification UI
      - [ ] WinBar
   - [x] telescope like extensible API
   - [ ] searching and filtering
-    - [ ] search grammar of `elfeed`
+    - [x] search grammar of `elfeed`
     - [ ] `rg` based live_grep
       - [x] Telescope
       - [ ] native
   - [ ] basic integrations
-    - [x] telescope.nvim
-    - [x] urlview.nvim # ended up as a custom implementaion
+    - [x] search
+      - [x] telescope.nvim
+      - [ ] fzf.vim
+    - [x] notifications
+      - [x] fidget.nvim
+      - [x] nvim-notify
+    - [ ] formatter
+      - [x] conform.nvim
+      - [ ] none-ls.nvim
+    - [x] urlview.nvim -> ended up as a custom implementaion
   - [ ] A Getting-started guide
 
 # 2.0 a full-featured web feed reader
 - [ ] handle old and esoteric feed formats
    - [ ] all feed types supported by [feedparser](https://github.com/kurtmckee/feedparser/blob/b3f6498bb50c59ccbc3d4ab0e4fac5687da2dea0/feedparser/api.py#L53)
+- [ ] feed-crawler.lua 
+  - reference: https://github.com/DBeath/feedsearch-crawler
 - [ ] act as feed service client
    - [ ] Tiny Tiny Rss
    - [ ] Inoreader/Old reader/Feedly...
 - [ ] more customizable UI
    - [ ] folders of feed views like `newsboat`
-   - [ ] expose API to show entries in dashboard plugins
+   - [ ] expose API for other plugins
+     - show entries in dashboard plugins
+     - statusline progress?
 - [ ] read `newsboat` configs and feeds for better migration
 - [ ] support expressive callbacks and hooks for user hacking
 - [ ] deep integrations and extensions
