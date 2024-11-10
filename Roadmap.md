@@ -10,20 +10,16 @@
        - https://github.com/paulirish/frontend-feeds
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
     - [ ] support nested opml files
-  - [ ] main UI
+  - [x] main UI
      - [x] FeedIndex
      - [x] FeedEntry
-     - [ ] WinBar
+     - [x] WinBar
   - [x] telescope like extensible API
-  - [ ] searching and filtering
+  - [x] search
     - [x] search grammar of `elfeed`
-    - [ ] `rg` based live_grep
-      - [x] Telescope
-      - [ ] native
   - [ ] basic integrations
     - [x] search
       - [x] telescope.nvim
-      - [ ] fzf.vim
     - [x] notifications
       - [x] fidget.nvim
       - [x] nvim-notify
