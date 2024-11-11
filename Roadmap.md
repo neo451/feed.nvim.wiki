@@ -3,10 +3,10 @@
     - [x] rss
     - [x] json
     - [x] atom
-  - [ ] stable feed fetching *WIP*
+  - [ ] stable feed fetching and handling *WIP* [500/1200]
   - [ ] opml support
     - [x] import/export simple opml files
-    - [x] test import of big opml entries, enable to fetch all and format them correctly
+    - [x] test import of big opml entries
        - https://github.com/paulirish/frontend-feeds
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
     - [ ] support nested opml files
