@@ -14,7 +14,7 @@
      - [x] FeedIndex
      - [x] FeedEntry
      - [x] WinBar
-　- [ ] database
+  - [ ] database
      - [x] lazy load entries by tags and date filter
      - [ ] strong simulate test
      - [ ] validate and metadata file
