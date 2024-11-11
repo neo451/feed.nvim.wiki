@@ -3,7 +3,7 @@
     - [x] rss
     - [x] json
     - [x] atom
-  - [ ] stable feed fetching and handling *WIP* [500/1200]
+  - [ ] stable feed fetching and handling *WIP* [1000/1200]
   - [ ] opml support
     - [x] import/export simple opml files
     - [x] test import of big opml entries
