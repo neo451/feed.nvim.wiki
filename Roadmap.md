@@ -27,6 +27,7 @@
     - [x] notifications
       - [x] fidget.nvim
       - [x] nvim-notify
+      - [ ] mini-notify
     - [ ] formatter
       - [x] conform.nvim
       - [ ] none-ls.nvim
