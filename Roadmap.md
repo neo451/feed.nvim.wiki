@@ -14,6 +14,10 @@
      - [x] FeedIndex
      - [x] FeedEntry
      - [x] WinBar
+　- [ ] database
+     - [x] lazy load entries by tags and date filter
+     - [ ] strong simulate test
+     - [ ] validate and metadata file
   - [x] telescope like extensible API
   - [x] search
     - [x] search grammar of `elfeed`
