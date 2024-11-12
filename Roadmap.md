@@ -3,25 +3,31 @@
     - [x] rss
     - [x] json
     - [x] atom
+    - [ ] lpeg date parsing
+       - negative dates
+    - [ ] lpeg url resolver 
+       - https://github.com/daurnimator/lpeg_patterns/blob/master/lpeg_patterns/uri.lua
+       - https://feedparser.readthedocs.io/en/latest/resolving-relative-links.html#which-values-are-uris
   - [ ] stable feed fetching and handling *WIP* [1000/1200]
-  - [ ] opml support
+  - [ ] opml
     - [x] import/export simple opml files
     - [x] test import of big opml entries
        - https://github.com/paulirish/frontend-feeds
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
     - [ ] support nested opml files
-  - [x] main UI
+  - [x] UI
      - [x] FeedIndex
      - [x] FeedEntry
      - [x] WinBar
+     - [ ] native telescope interface
   - [ ] database
      - [x] lazy load entries by tags and date filter
      - [ ] strong simulation test
      - [ ] validate and metadata file
   - [x] telescope like extensible API
-     - [ ] get_entry | show_entry
+     - [x] get_entry | show_entry
      - [ ] db iter | filter | tag | untag
-     - [ ] on_attach(map) | on_fetch(entry)
+     - [ ] on_attach(map) | on_fetch(entry) | layout(entry)
      - [ ] tutorial on autotags, write rules
      - [ ] tutorial on custom actions | podcast | glow | w3m | pandoc
   - [x] search
@@ -58,7 +64,9 @@
      - show entries in dashboard plugins
      - statusline progress?
    - [ ] Rsshub integration
-   - [ ] like [elfeed-org](https://github.com/remyhonig/elfeed-org), allow feed management by markup files
+   - [ ] Markup as OPML
+     - like [elfeed-org](https://github.com/remyhonig/elfeed-org)
+     - allow feed management by markup files, write rules in embeded code blocks to filter that feed or that tag group!
    - [ ] zenmode.nvim
    - [ ] w3m.vim
    - [ ] ChatGPT.nvim / openai-lua lib
