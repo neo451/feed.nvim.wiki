@@ -5,6 +5,7 @@
     - [x] atom
     - [ ] lpeg date parsing
        - negative dates
+       - handle bogus dates, register date formats
     - [ ] lpeg url resolver 
        - https://github.com/daurnimator/lpeg_patterns/blob/master/lpeg_patterns/uri.lua
        - https://feedparser.readthedocs.io/en/latest/resolving-relative-links.html#which-values-are-uris
@@ -12,6 +13,7 @@
     - [ ] more structured concurrency? 
     - [ ] follow redirects and inform new loc and gone
     - [ ] take etag and last modified header into account
+    - [ ] bozo tag
   - [ ] OPML
     - [x] import/export simple opml files
     - [x] test import of big opml entries
