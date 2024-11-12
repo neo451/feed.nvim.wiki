@@ -1,5 +1,5 @@
 # 1.0 a stable, simple and local reader
-  - [x] handle mainstream feed versions 
+  - [x] Mainstream feed format support 
     - [x] rss
     - [x] json
     - [x] atom
@@ -8,8 +8,11 @@
     - [ ] lpeg url resolver 
        - https://github.com/daurnimator/lpeg_patterns/blob/master/lpeg_patterns/uri.lua
        - https://feedparser.readthedocs.io/en/latest/resolving-relative-links.html#which-values-are-uris
-  - [ ] stable feed fetching and handling *WIP* [1000/1200]
-  - [ ] opml
+  - [ ] Stable feed fetching and handling *WIP* [1000/1200]
+    - [ ] more structured concurrency? 
+    - [ ] follow redirects and inform new loc and gone
+    - [ ] take etag and last modified header into account
+  - [ ] OPML
     - [x] import/export simple opml files
     - [x] test import of big opml entries
        - https://github.com/paulirish/frontend-feeds
@@ -19,22 +22,23 @@
      - [x] FeedIndex
      - [x] FeedEntry
      - [x] WinBar
-     - [ ] native telescope interface
-  - [ ] database
+  - [ ] Database
      - [x] lazy load entries by tags and date filter
      - [ ] strong simulation test
      - [ ] validate and metadata file
-  - [x] telescope like extensible API
+  - [x] Extensible API
      - [x] get_entry | show_entry
      - [ ] db iter | filter | tag | untag
      - [ ] on_attach(map) | on_fetch(entry) | layout(entry)
      - [ ] tutorial on autotags, write rules
      - [ ] tutorial on custom actions | podcast | glow | w3m | pandoc
-  - [x] search
+  - [x] Search
     - [x] search grammar of `elfeed`
   - [ ] Integrations
-    - [x] search
+    - [x] search engine
       - [x] telescope.nvim
+      - [ ] mini.pick
+      - [ ] fzf.vim
     - [x] notifications
       - [x] fidget.nvim
       - [x] nvim-notify
