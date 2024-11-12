@@ -19,6 +19,11 @@
      - [ ] strong simulation test
      - [ ] validate and metadata file
   - [x] telescope like extensible API
+     - [ ] get_entry | show_entry
+     - [ ] db iter | filter | tag | untag
+     - [ ] on_attach(map) | on_fetch(entry)
+     - [ ] tutorial on autotags, write rules
+     - [ ] tutorial on custom actions | podcast | glow | w3m | pandoc
   - [x] search
     - [x] search grammar of `elfeed`
   - [ ] Integrations
@@ -43,7 +48,9 @@
    - [ ] Tiny Tiny Rss
    - [ ] Inoreader/Old reader/Feedly...
 - [ ] more customizable UI
-   - [ ] folders of feed views like `newsboat`
+   - [ ] filetree view of feed
+     - like `newsboat` 
+     - [nui.tree](https://github.com/MunifTanjim/nui.nvim/tree/main/lua/nui/tree)
 - [ ] read `newsboat` configs and feeds for better migration
 - [ ] support expressive callbacks and hooks for user hacking
 - [ ] Integrations and extensions
@@ -58,6 +65,7 @@
    - [ ] render-markdown.nvim 
 - [ ] web interface like `elfeed-web`
    - [ ] [lapis](https://leafo.net/lapis/reference.html)?
+   - [ ] [markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)
 
 
 
