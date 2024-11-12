@@ -16,18 +16,18 @@
      - [x] WinBar
   - [ ] database
      - [x] lazy load entries by tags and date filter
-     - [ ] strong simulate test
+     - [ ] strong simulation test
      - [ ] validate and metadata file
   - [x] telescope like extensible API
   - [x] search
     - [x] search grammar of `elfeed`
-  - [ ] basic integrations
+  - [ ] Integrations
     - [x] search
       - [x] telescope.nvim
     - [x] notifications
       - [x] fidget.nvim
       - [x] nvim-notify
-      - [ ] mini-notify
+      - [x] mini-notify
     - [ ] formatter
       - [x] conform.nvim
       - [ ] none-ls.nvim
@@ -44,12 +44,12 @@
    - [ ] Inoreader/Old reader/Feedly...
 - [ ] more customizable UI
    - [ ] folders of feed views like `newsboat`
+- [ ] read `newsboat` configs and feeds for better migration
+- [ ] support expressive callbacks and hooks for user hacking
+- [ ] Integrations and extensions
    - [ ] expose API for other plugins
      - show entries in dashboard plugins
      - statusline progress?
-- [ ] read `newsboat` configs and feeds for better migration
-- [ ] support expressive callbacks and hooks for user hacking
-- [ ] deep integrations and extensions
    - [ ] Rsshub integration
    - [ ] like [elfeed-org](https://github.com/remyhonig/elfeed-org), allow feed management by markup files
    - [ ] zenmode.nvim
