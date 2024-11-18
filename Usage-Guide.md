@@ -10,7 +10,7 @@
 
 # Feed Management
 There are three ways of adding feed and update them.
-* In bulk
+* From config
   1. Pass your feeds as list of url and tags in setup
   2. Use `Feed update` to update all the feeds in the db
 ```lua
@@ -23,10 +23,6 @@ require"feed".setup{
    }
  }
 ```
-
-* One by one
-  * Use `Feed add_feed` to add feed to the db
-  * Use `Feed update_feed` to update a feed
 * From opml
   * Use `Feed load_opml` to import your opml file
   * Use `Feed export_opml` to export your opml file to load in other readers
@@ -38,7 +34,7 @@ require"feed".setup{
 - use `Feed search` to filter your feeds
 - Grammar
   - no modifier means `regex`, searches entries' title
-    - `!` at the begennig means reverse match
+    - *TODO* `!` at the begennig means reverse match
     - `=` is also regex but matches the entries' feed
   - `+` means `must_have`, searches entries' tags
   - `-` means `must_not_have`, searches entries' tags
