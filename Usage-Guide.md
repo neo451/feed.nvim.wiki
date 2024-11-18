@@ -49,4 +49,3 @@ require"feed".setup{
 2. Live grep
 
 - use `Feed grep` to use telescope's `live_grep` (requires `ripgrep`) to do fulltext search accross your database.
-- use `Feed telescope` to search through the titles of your database.
