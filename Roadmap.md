@@ -4,22 +4,23 @@
     - [x] json
     - [x] atom
     - [ ] lpeg date parsing
-       - negative dates
-       - handle bogus dates, register date formats
-    - [ ] lpeg url resolver 
+       - [ ] normal date formats
+       - [ ] handle bogus dates, allow register new date formats
+    - [ ] url resolver
+       - [x] atom
+       - [ ] rss with atom:base tags
        - https://github.com/daurnimator/lpeg_patterns/blob/master/lpeg_patterns/uri.lua
        - https://feedparser.readthedocs.io/en/latest/resolving-relative-links.html#which-values-are-uris
   - [ ] Stable feed fetching and handling *WIP* [1000/1200]
-    - [ ] more structured concurrency? 
-    - [ ] follow redirects and inform new loc and gone
-    - [ ] take etag and last modified header into account
+    - [ ] http status code features: redirects, new loc, gone
+    - [x] etag and last modified header
     - [ ] bozo tag
-  - [ ] OPML
+  - [x] OPML
     - [x] import/export simple opml files
     - [x] test import of big opml entries
        - https://github.com/paulirish/frontend-feeds
        - https://github.com/sturobson/myRSS/blob/master/subscriptions.xml
-    - [ ] support nested opml files
+    - [x] support nested opml files
   - [x] UI
      - [x] FeedIndex
      - [x] FeedEntry
