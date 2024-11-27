@@ -3,9 +3,7 @@
     - [x] rss
     - [x] json
     - [x] atom
-    - [ ] lpeg date parsing
-       - [ ] normal date formats
-       - [ ] handle bogus dates, allow register new date formats
+    - [x] lpeg date parsing
     - [ ] url resolver
        - [x] atom
        - [ ] rss with atom:base tags
@@ -14,7 +12,6 @@
   - [ ] Stable feed fetching and handling *WIP* [1000/1200]
     - [ ] http status code features: redirects, new loc, gone
     - [x] etag and last modified header
-    - [ ] bozo tag
   - [x] OPML
     - [x] import/export simple opml files
     - [x] test import of big opml entries
@@ -31,13 +28,15 @@
      - [ ] validate and metadata file
   - [x] Extensible API
      - [x] get_entry | show_entry
-     - [ ] db iter | filter | tag | untag
-     - [ ] on_attach(map) | on_fetch(entry) | layout(entry)
+     - [ ] autocmd events
      - [ ] tutorial on autotags, write rules
      - [ ] tutorial on custom actions | podcast | glow | w3m | pandoc
   - [x] Search
     - [x] search grammar of `elfeed`
   - [ ] Integrations
+    - [ ] image rendering
+      - [ ] image.nvim
+      - [ ] wait for neovim native!
     - [x] search engine
       - [x] telescope.nvim
       - [ ] mini.pick
@@ -50,6 +49,7 @@
       - [x] conform.nvim
       - [ ] none-ls.nvim
     - [x] urlview.nvim -> ended up as a custom implementaion
+  - [x] Rsshub integration
   - [ ] A Getting-started guide
 
 # 2.0 a full-featured web feed reader
@@ -70,14 +70,9 @@
    - [ ] expose API for other plugins
      - show entries in dashboard plugins
      - statusline progress?
-   - [ ] Rsshub integration
    - [ ] Markup as OPML
      - like [elfeed-org](https://github.com/remyhonig/elfeed-org)
      - allow feed management by markup files, write rules in embeded code blocks to filter that feed or that tag group!
-   - [ ] zenmode.nvim
-   - [ ] w3m.vim
-   - [ ] ChatGPT.nvim / openai-lua lib
-   - [ ] render-markdown.nvim 
 - [ ] web interface like `elfeed-web`
    - [ ] [lapis](https://leafo.net/lapis/reference.html)?
    - [ ] [markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)
