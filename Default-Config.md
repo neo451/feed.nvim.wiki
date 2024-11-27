@@ -4,16 +4,19 @@ local default = {
    ---@type string
    db_dir = vim.fn.stdpath "data" .. "/feed",
    ---@type string
-   colorscheme = "morning",
+   colorscheme = vim.g.colorname,
    ---@type string
    date_format = "%Y-%m-%d",
-   ---@type string
-   split_cmd = "13split",
    ---@type boolean
    enable_default_keybindings = true,
+   ---@type string
+   rsshub_instance = "https://rsshub.app",
    options = {
       ---@type table<string, any>
       index = {
+         swapfile = false,
+         undolevels = -1,
+         undoreload = 0,
          conceallevel = 0,
          wrap = false,
          number = false,
@@ -35,6 +38,12 @@ local default = {
    },
    ---@type table<string, any>
    layout = {
+      -- TODO: validate
+      {
+         "date",
+         width = 10,
+         color = "Directory",
+      },
       {
          "feed",
          width = 25,
@@ -47,11 +56,14 @@ local default = {
       },
       {
          "title",
-         right_justify = false,
          width = 80,
          color = "@markup.strong",
       },
-      header = "Hint: <M-CR> open in split | <CR> open | + add tag | - remove tag | ? help", -- TODO: placeholder set to nil
+      {
+         "query",
+         right = true,
+         color = "Pmenu",
+      },
    },
 
    search = {
@@ -60,8 +72,11 @@ local default = {
 
    ---@type feed.feed[]
    feeds = {},
-   integrations = {
-      telescope = {},
+   progress = {
+      "fidget",
+      "notify",
+      "mini",
+      "native",
    },
-}  
+}
 ```
