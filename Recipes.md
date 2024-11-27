@@ -1,3 +1,5 @@
+**This part is WIP**
+
 ```lua
 local feed = require("feed")
 
@@ -19,5 +21,3 @@ local function show_in_w3m()
 end
 
 ```
-
-TODO: document on_attach
