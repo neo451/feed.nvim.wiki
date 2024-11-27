@@ -9,9 +9,8 @@
 - renders a status message for feed fetching progress
 
 ## [telesope.nvim](https://github.com/nvim-telescope/telescope.nvim)
-- Allows fuzzy finding your feeds and entries.
-- just searches the whole db for now.
-- [ ] *TODO* search by feed name/tag.
+- Integrated with the DSL query
+- Integrated with the live grep
 
 # No specific support but *Cool* to use
 
@@ -21,9 +20,11 @@
 ## [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)
 - Allows rendering markdown entries beautifully.
 
+## [markview.nvim](https://github.com/OXY2DEV/markview.nvim)
+- Allows rendering markdown entries beautifully.
+
 ## [w3m.vim](https://github.com/yuratomo/w3m.vim)
 - Allows more browser-like reading.
-- Currently binded to `w` keys in index buffer.
 - [ ] *TODO* smoothly quite like a normal entry buffer.
 
 ## zenmode.nvim
