@@ -10,7 +10,7 @@
 
 # Feed Management
 
-1. From config
+## From config
   * Pass your feeds as list of url and tags in setup
   * Use `Feed update` to update all or `Feed update_feed` to update one feed
 ```lua
@@ -18,19 +18,21 @@ require"feed".setup{
   feeds = {
      -- These two styles all work
      "https://neovim.io/news.xml",
-     { "https://neovim.io/news.xml", name = "Neovim News", tags = { "tech", "news" } }, -- tags given to a feed to be tagged to all its entries
+     -- tags given to a feed to be tagged to all its entries
+     { "https://neovim.io/news.xml", name = "Neovim News", tags = { "tech", "news" } }, 
      -- RssHub link is also a first class citizen like http/https
-     "rsshub://apnews/topics/apf-topnews" -- rsshub://{route} will be the unique identifier in the database and resolved when fetching feeds which instance to use base on your config.rsshub_instance
+     -- rsshub://{route} will be the unique identifier in the database and resolved when fetching feeds which instance to use base on your config.rsshub_instance
+     "rsshub://apnews/topics/apf-topnews" 
    }
  }
 ```
-2. From opml
+## From opml
   * Use `Feed load_opml` to import your opml file
   * Use `Feed export_opml` to export your opml file to load in other readers
 
 # Feed Searching
 
-1. DSL query
+## DSL query
 
 - use `Feed search` to filter your feeds
 - Grammar
@@ -45,7 +47,6 @@ require"feed".setup{
   - `#` means `limit`, limits the number of entries
   - Example: `Feed search +blog +unread -star @6-months-ago #10 zig !rust` shows 10 entries with tags blog and unread, without tag star, and are published within 6 month, making sure they have zig and not rust in the title.
   - the default query is `+unread @6-months-ago`
-
-2. Live grep
+## Live grep
 
 - use `Feed grep` to use telescope's `live_grep` (requires `ripgrep`) to do fulltext search accross your database.
