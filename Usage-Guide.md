@@ -8,6 +8,22 @@
   * Either do `:Feed update_feed neovim.io/news.xml`, you get tab completion if available
   * Or just type the `:Feed update_feed` alone, and either select or type in the missing argument
 
+* Some important commands
+
+| name | use | default keymap (in the views managed by this plugin) |
+| ---- | ------ |---------|
+| update| update all feeds in database | none |
+| update_feed | update a single feed | none |
+| show_index | show the aggregate view / search results | none |
+| show_entry | show the entry under cursor | `<CR>` |
+| search | query the db | `s` |
+| refresh | refresh the index | `r` | 
+| tag/untag | tag current entry | `+`/`-` |
+| open_in_browser | open the current entry in browser | `b` |
+| urlview | show an entry's urls and open them | `r` in entry view |
+| open_url | open the link undercursor | `gx` in entry view |
+
+
 # Feed Management
 
 ## From config
