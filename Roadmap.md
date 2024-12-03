@@ -28,9 +28,8 @@
      - [ ] validate and metadata file
   - [x] Extensible API
      - [x] get_entry | show_entry
-     - [ ] autocmd events
-     - [ ] tutorial on autotags, write rules
-     - [ ] tutorial on custom actions | podcast | glow | w3m | pandoc
+     - [x] autocmd events
+     - [ ] autotags, rules for maping things
   - [x] Search
     - [x] search grammar of `elfeed`
   - [ ] Integrations
@@ -42,6 +41,7 @@
       - [ ] mini.pick
       - [ ] fzf.vim
     - [x] notifications
+      - [x] snacks.nvim
       - [x] fidget.nvim
       - [x] nvim-notify
       - [x] mini-notify
