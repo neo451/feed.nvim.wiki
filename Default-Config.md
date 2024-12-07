@@ -7,10 +7,10 @@ local default = {
    colorscheme = vim.g.colorname,
    ---@type string
    date_format = "%Y-%m-%d",
-   ---@type boolean
-   enable_default_keybindings = true,
    ---@type string
    rsshub_instance = "https://rsshub.app",
+   ---@type string[]
+   curl_params = {},
    options = {
       ---@type table<string, any>
       index = {
@@ -18,6 +18,7 @@ local default = {
          undolevels = -1,
          undoreload = 0,
          conceallevel = 0,
+         signcolumn = "no",
          wrap = false,
          number = false,
          relativenumber = false,
@@ -36,7 +37,7 @@ local default = {
          filetype = "markdown",
       },
    },
-   ---@type table<string, any>
+   ---@type table[]
    layout = {
       -- TODO: validate
       {
@@ -59,24 +60,68 @@ local default = {
          width = 80,
          color = "@markup.strong",
       },
-      {
-         "query",
-         right = true,
-         color = "Pmenu",
-      },
    },
 
    search = {
       default_query = "@6-months-ago +unread",
+      backend = {
+         "mini.pick",
+         "telescope",
+      },
+   },
+
+   progress = {
+      backend = {
+         "snacks",
+         "fidget",
+         "notify",
+         "mini.notify",
+         "native",
+      },
    },
 
    ---@type feed.feed[]
    feeds = {},
-   progress = {
-      "fidget",
-      "notify",
-      "mini",
-      "native",
+
+   tag2icon = {
+      pod = "📻",
+      unread = "👀",
+      read = "✅",
+      star = "🌟",
+      news = "📰",
+      tech = "🦾",
+      app = "📱",
+      blog = "📝",
+      email = "📧",
+   },
+
+   keys = {
+      index = {
+         _dot = ".",
+         _undo = "u",
+         show_entry = "<CR>",
+         show_split = "<M-CR>",
+         show_browser = "b",
+         refresh = "r",
+         search = "s",
+         link_to_clipboard = "y",
+         untag = "-",
+         tag = "+",
+         quit = "q",
+      },
+      entry = {
+         show_browser = "b",
+         show_next = "}",
+         show_prev = "{",
+         search = "s",
+         untag = "-",
+         tag = "+",
+         quit = "q",
+         link_to_clipboard = "y",
+         urlview = "r",
+         open_url = "gx",
+      },
    },
 }
+
 ```
