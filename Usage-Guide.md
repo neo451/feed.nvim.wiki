@@ -7,21 +7,17 @@
 * To give arguments to a command, for example `Feed update_feed` which is a requires one additional argument
   * Either do `:Feed update_feed neovim.io/news.xml`, you get tab completion if available
   * Or just type the `:Feed update_feed` alone, and either select or type in the missing argument
-
-* Some important commands
-
-| name | use | default keymap (in the views managed by this plugin) |
-| ---- | ------ |---------|
-| update| update all feeds in database | none |
-| update_feed | update a single feed | none |
-| show_index | show the aggregate view / search results | none |
-| show_entry | show the entry under cursor | `<CR>` |
-| search | query the db | `s` |
-| refresh | refresh the index | `r` | 
-| tag/untag | tag current entry | `+`/`-` |
-| open_in_browser | open the current entry in browser | `b` |
-| urlview | show an entry's urls and open them | `r` in entry view |
-| open_url | open the link undercursor | `gx` in entry view |
+* Keymaps
+  * this plugins does not create any keymaps outsid of the buffers managed by itself, but following commands are worth binding to global keymaps
+  ```lua
+  vim.keymap.set("n", "<leader>fu", "<cmd>Feed update<cr>", { desc = "Feed update" }
+  vim.keymap.set("n", "<leader>fi", "<cmd>Feed index<cr>", { desc = "Feed index" }
+  vim.keymap.set("n", "<leader>ff", "<cmd>Feed<cr>", { desc = "Feed menu" }
+  vim.keymap.set("n", "<leader>fg", "<cmd>Feed search<cr>", { desc = "Feed search" }
+  ```
+  * All the keymaps
+    * see [Default Config](https://github.com/neo451/feed.nvim/wiki/Default-Config)'s keys section.
+    * see press `?` in index or entry buffer.
 
 
 # Feed Management
@@ -51,6 +47,7 @@ require"feed".setup{
 ## DSL query
 
 - use `Feed search` to filter your feeds
+- you can also pass the query like `Feed =neovim +read`
 - Grammar
   - no modifier means `regex`, searches entries' title
     - `=` is also regex but matches the entries' feed
