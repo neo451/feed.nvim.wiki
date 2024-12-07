@@ -7,11 +7,10 @@
     - [ ] url resolver
        - [x] atom
        - [ ] rss with atom:base tags
-       - https://github.com/daurnimator/lpeg_patterns/blob/master/lpeg_patterns/uri.lua
-       - https://feedparser.readthedocs.io/en/latest/resolving-relative-links.html#which-values-are-uris
-  - [ ] Stable feed fetching and handling *WIP* [1000/1200]
-    - [ ] http status code features: redirects, new loc, gone
+  - [x] Stable feed fetching and handling *WIP* [1000/1200]
+    - [x] http status code features: redirects, new loc, gone
     - [x] etag and last modified header
+    - [x] none-blocking update with child process
   - [x] OPML
     - [x] import/export simple opml files
     - [x] test import of big opml entries
@@ -38,16 +37,13 @@
       - [ ] wait for neovim native!
     - [x] search engine
       - [x] telescope.nvim
-      - [ ] mini.pick
+      - [x] mini.pick
       - [ ] fzf.vim
     - [x] notifications
       - [x] snacks.nvim
       - [x] fidget.nvim
       - [x] nvim-notify
       - [x] mini-notify
-    - [ ] formatter
-      - [x] conform.nvim
-      - [ ] none-ls.nvim
     - [x] urlview.nvim -> ended up as a custom implementaion
   - [x] Rsshub integration
   - [ ] A Getting-started guide
