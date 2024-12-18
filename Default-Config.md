@@ -1,8 +1,10 @@
 ```lua
+
+
 ---@class feed._config
 local default = {
    ---@type string
-   db_dir = vim.fn.stdpath "data" .. "/feed",
+   db_dir = vim.fn.stdpath("data") .. "/feed",
    ---@type string
    colorscheme = vim.g.colorname,
    ---@type string
@@ -23,7 +25,8 @@ local default = {
          number = false,
          relativenumber = false,
          modifiable = false,
-         listchars = "tab:> ,nbsp:+",
+         list = false,
+         statuscolumn = " ",
       },
 
       ---@type table<string, any>
@@ -34,36 +37,44 @@ local default = {
          number = false,
          relativenumber = false,
          modifiable = false,
-         filetype = "markdown",
+         list = false,
+         spell = false,
+         statuscolumn = " ",
       },
    },
    ---@type table[]
    layout = {
-      -- TODO: validate
       {
          "date",
          width = 10,
-         color = "Directory",
+         color = "FeedDate",
       },
       {
          "feed",
          width = 25,
-         color = "Title",
+         color = "FeedTitle",
       },
       {
          "tags",
          width = 15,
-         color = "WhiteSpace",
+         color = "FeedTags",
       },
       {
          "title",
          width = 80,
-         color = "@markup.strong",
+         color = "FeedTitle",
+      },
+      {
+         "last_updated",
+         right = true,
+         width = 0,
+         color = "FeedDate",
       },
       {
          "query",
          right = true,
-         color = "Pmenu",
+         width = 0,
+         color = "FeedLabel",
       },
    },
 
@@ -72,23 +83,33 @@ local default = {
       backend = {
          "mini.pick",
          "telescope",
+         "fzf-lua",
       },
    },
 
    progress = {
       backend = {
-         "snacks",
          "fidget",
-         "notify",
+         "nvim-notify",
          "mini.notify",
+         "snacks",
          "native",
       },
+   },
+
+   data = {
+      backend = "local",
    },
 
    ---@type feed.feed[]
    feeds = {},
 
+   integrations = {
+      telescope = {},
+   },
+
    tag2icon = {
+      enabled = false,
       pod = "📻",
       unread = "👀",
       read = "✅",
