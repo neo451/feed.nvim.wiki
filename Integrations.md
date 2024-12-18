@@ -2,15 +2,16 @@
 
 # Out of Box Integrated
 
-## [fidget.nvim](https://github.com/j-hui/fidget.nvim)
-- renders a status message for feed fetching progress
+## Progress bar
+  - [fidget.nvim](https://github.com/j-hui/fidget.nvim)
+  - [nvim-notify](https://github.com/rcarriga/nvim-notify)
+  - [mini.notify](https://github.com/echasnovski/mini.notify)
+  - [snacks.nvim](https://github.com/folke/snacks.nvim)
 
-## [nvim-notify](https://github.com/rcarriga/nvim-notify)
-- renders a status message for feed fetching progress
-
-## [telesope.nvim](https://github.com/nvim-telescope/telescope.nvim)
-- Integrated with the DSL query
-- Integrated with the live grep
+## Menu/Search/Grep/Urlview interface
+  - [telesope.nvim](https://github.com/nvim-telescope/telescope.nvim)
+  - [mini.pick](https://github.com/echasnovski/mini.pick)
+  - [fzf-lua](https://github.com/ibhagwan/fzf-lua)
 
 # No specific support but *Cool* to use
 
@@ -25,6 +26,5 @@
 
 ## [w3m.vim](https://github.com/yuratomo/w3m.vim)
 - Allows more browser-like reading.
-- [ ] *TODO* smoothly quite like a normal entry buffer.
 
 ## zenmode.nvim
