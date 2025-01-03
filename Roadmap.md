@@ -23,12 +23,11 @@
      - [x] WinBar
   - [ ] Database
      - [x] lazy load entries by tags and date filter
-     - [ ] strong simulation test
-     - [ ] validate and metadata file
+     - [ ] validate db
   - [x] Extensible API
      - [x] get_entry | show_entry
      - [x] autocmd events
-     - [ ] autotags, rules for maping things
+     - [ ] hooks to run before saving entry
   - [x] Search
     - [x] search grammar of `elfeed`
   - [ ] Integrations
@@ -38,7 +37,7 @@
     - [x] search engine
       - [x] telescope.nvim
       - [x] mini.pick
-      - [ ] fzf.vim
+      - [x] fzf-lua
     - [x] notifications
       - [x] snacks.nvim
       - [x] fidget.nvim
@@ -54,24 +53,24 @@
 - [ ] feed-crawler.lua 
   - reference: https://github.com/DBeath/feedsearch-crawler
 - [ ] act as feed service client
-   - [ ] Tiny Tiny Rss
+   - self hosted ones, priority
+     - [x] Tiny Tiny Rss
+     - [ ] fresh rss
+     - [ ] miniflex
    - [ ] Inoreader/Old reader/Feedly...
+- [ ] web interface like `elfeed-web`
+   - [ ] build with libuv
 - [ ] more customizable UI
    - [ ] filetree view of feed
-     - like `newsboat` 
      - [nui.tree](https://github.com/MunifTanjim/nui.nvim/tree/main/lua/nui/tree)
 - [ ] read `newsboat` configs and feeds for better migration
-- [ ] support expressive callbacks and hooks for user hacking
 - [ ] Integrations and extensions
-   - [ ] expose API for other plugins
-     - show entries in dashboard plugins
-     - statusline progress?
-   - [ ] Markup as OPML
-     - like [elfeed-org](https://github.com/remyhonig/elfeed-org)
-     - allow feed management by markup files, write rules in embeded code blocks to filter that feed or that tag group!
-- [ ] web interface like `elfeed-web`
-   - [ ] [lapis](https://leafo.net/lapis/reference.html)?
-   - [ ] [markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)
+   - show entries in dashboard plugins
+   - statusline progress?
+- [ ] Markup as OPML
+   - like [elfeed-org](https://github.com/remyhonig/elfeed-org)
+   - allow feed management by markup files, write rules in embeded code blocks to filter that feed or that tag group!
+
 
 
 
