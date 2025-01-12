@@ -28,19 +28,29 @@
 ```lua
 require"feed".setup{
   feeds = {
-     -- These two styles all work
+     -- These two styles both work
      "https://neovim.io/news.xml",
      -- tags given to a feed to be tagged to all its entries
      { "https://neovim.io/news.xml", name = "Neovim News", tags = { "tech", "news" } }, 
-     -- RssHub link is also a first class citizen like http/https
-     -- rsshub://{route} will be the unique identifier in the database and resolved when fetching feeds which instance to use base on your config.rsshub_instance
-     "rsshub://apnews/topics/apf-topnews" 
    }
  }
 ```
 ## From opml
   * Use `Feed load_opml` to import your opml file
   * Use `Feed export_opml` to export your opml file to load in other readers
+
+## Url format
+### http links
+  * must start with http/https
+### RSSHub links
+  * RssHub link is also a first class citizen like http/https
+  * rsshub://{route} will be the unique identifier in the database and resolved when fetching feeds which instance to use base on your config.rsshub_instance
+  * eg: "rsshub://apnews/topics/apf-topnews" 
+### GitHub links
+  * neo451/feed.nvim  <- defaults to subscribing to the commits
+  * neo451/feed.nvim/releases
+  * github://neo451/feed.nvim
+  * https://github.com/neo451/feed.nvim.releases.atom
 
 # Feed Searching
 
