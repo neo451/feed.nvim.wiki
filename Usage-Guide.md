@@ -12,7 +12,7 @@
 
 - Keymaps
 
-  - this plugins does not create any keymaps outsid of the buffers managed by itself, but following commands are worth binding to global keymaps
+  - this plugins does not create any keymaps outside of the buffers managed by itself, but following commands are worth binding to global keymaps
 
   ```lua
   vim.keymap.set("n", "<leader>fu", "<cmd>Feed update<cr>", { desc = "Feed update" }
@@ -116,6 +116,6 @@ require"feed".setup{
   - Example: `Feed search +blog +unread -star @6-months-ago #10 zig !rust` shows 10 entries with tags blog and unread, without tag star, and are published within 6 month, making sure they have zig and not rust in the title.
   - the default query is `+unread @6-months-ago`
 
-## Live grep
+## Live grep (experimental)
 
-- use `Feed grep` to use telescope's `live_grep` (requires `ripgrep`) to do fulltext search accross your database.
+- use `Feed grep` to grep entries, requires `rg`
