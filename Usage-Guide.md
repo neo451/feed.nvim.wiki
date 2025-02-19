@@ -106,13 +106,13 @@ require"feed".setup{
 - the default query when you open up the index buffer is `+unread @6-months-ago`
 - Grammar is as follows:
 
-### Regex against title
+### Regex against title or entry's url
 
 - no modifier means feeds with the string
 - `!` means feeds without
 - this match respects your `ignorecase` option
 
-### Regex against feed and feedUrl
+### Regex against feed and feed's url
 
 - `=` is matching
 - `~` is not matching
@@ -150,9 +150,9 @@ Only show entries about Linux or Linus from the last year.
 
 Only show the most recent 10 previously-read entries tagged as youtube.
 
-- `+unread !x?emacs` TODO:
+- `+unread !n\=vim`
 
-Only show unread entries not having emacs or xemacs in the title or link.
+Only show unread entries not having vim or nvim in the title or link.
 
 - `+emacs =http://example.org/feed/`
 
