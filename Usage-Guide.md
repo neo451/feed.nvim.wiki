@@ -103,18 +103,39 @@ require"feed".setup{
 
 - use `Feed search` to filter your feeds
 - you can also pass the query like `Feed =neovim +read`
-- Grammar
-  - no modifier means `regex`, searches entries' title
-    - `=` is also regex but matches the entries' feed
-  - `+` means `must_have`, searches entries' tags
-  - `-` means `must_not_have`, searches entries' tags
-  - `@` means `date`, searches entries' date
-    - `2015-8-10` searches only entries after the date
-    - `2-months-ago` searches only entries within two months from now
-    - `1-year-ago--6-months-ago` means entries in the period
-  - `#` means `limit`, limits the number of entries
-  - Example: `Feed search +blog +unread -star @6-months-ago #10 zig !rust` shows 10 entries with tags blog and unread, without tag star, and are published within 6 month, making sure they have zig and not rust in the title.
-  - the default query is `+unread @6-months-ago`
+- the default query when you open up the index buffer is `+unread @6-months-ago`
+- Grammar is as follows:
+
+### Regex against title
+
+- no modifier means feeds with the string
+- `!` means feeds without
+- this match respects your `ignorecase` option
+
+### Regex against feed and feedUrl
+
+- `=` is matching
+- `~` is not matching
+
+### Tags
+
+- `+` means `must_have`, searches entries' tags
+- `-` means `must_not_have`, searches entries' tags
+
+### Date
+
+- `@` means `date`, searches entries' date
+- `2015-8-10` searches only entries after the date
+- `2-months-ago` searches only entries within two months from now
+- `1-year-ago--6-months-ago` means entries in the period
+
+### Limit
+
+- `#` means `limit`, limits the number of entries
+
+### Examples
+
+- `Feed search +blog +unread -star @6-months-ago #10 zig !rust` shows 10 entries with tags blog and unread, without tag star, and are published within 6 month, making sure they have zig and not rust in the title.
 
 ## Live grep (experimental)
 
