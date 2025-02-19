@@ -135,7 +135,28 @@ require"feed".setup{
 
 ### Examples
 
-- `Feed search +blog +unread -star @6-months-ago #10 zig !rust` shows 10 entries with tags blog and unread, without tag star, and are published within 6 month, making sure they have zig and not rust in the title.
+- `+blog +unread -star @6-months-ago #10 zig !rust`
+  shows 10 entries with tags blog and unread, without tag star, and are published within 6 month, making sure they have zig and not rust in the title.
+
+- `@6-months-ago +unread`
+
+Only show unread entries of the last six months. This is the default filter.
+
+- `linu[xs] @1-year-old`
+
+Only show entries about Linux or Linus from the last year.
+
+- `-unread +youtube #10`
+
+Only show the most recent 10 previously-read entries tagged as youtube.
+
+- `+unread !x?emacs` TODO:
+
+Only show unread entries not having emacs or xemacs in the title or link.
+
+- `+emacs =http://example.org/feed/`
+
+Only show entries tagged as emacs from a specific feed.
 
 ## Live grep (experimental)
 
