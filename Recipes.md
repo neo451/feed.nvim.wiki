@@ -1,5 +1,3 @@
-# Recipes
-
 ## Define custom keys
 
 ```lua
