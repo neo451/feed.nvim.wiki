@@ -4,7 +4,9 @@
 local function play_podcast()
    local link = require("feed").get_entry().link
    if link:find("mp3") then
-      vim.system({ "vlc.exe", link })
+       vim.ui.open(link)
+       -- any other player like:
+       -- vim.system({ "vlc.exe", link })
    else
       vim.notify("not a podcast episode")
    end

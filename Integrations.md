@@ -3,7 +3,6 @@
 ## Progress bar
 
 - [fidget.nvim](https://github.com/j-hui/fidget.nvim)
-- [nvim-notify](https://github.com/rcarriga/nvim-notify)
 - [mini.notify](https://github.com/echasnovski/mini.notify)
 - [snacks.nvim](https://github.com/folke/snacks.nvim)
 
@@ -24,4 +23,3 @@
 
 - [w3m.vim](https://github.com/yuratomo/w3m.vim)
 - zenmode.nvim
-
