@@ -8,7 +8,7 @@
   - [ ] url resolver
     - [x] atom
     - [ ] rss with atom:base tags
-- [x] Stable feed fetching and handling _WIP_ [1000/1200]
+- [x] Stable feed fetching and parsing
   - [x] http status code features: redirects, new loc, gone
   - [x] etag and last modified header
   - [x] none-blocking update with child process
